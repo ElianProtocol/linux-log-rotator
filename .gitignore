@@ -1,2 +1,5 @@
-linux-log-rotator
-*.log
+/linux-log-rotator
+/*.log
+/*.bak
+/*.rotate.lock
+/.*.new-*
